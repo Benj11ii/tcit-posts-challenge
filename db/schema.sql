@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS posts (
+  id          SERIAL PRIMARY KEY,
+  nombre      VARCHAR(100) NOT NULL,
+  descripcion VARCHAR(500) NOT NULL,
+  created_at  TIMESTAMPTZ  NOT NULL DEFAULT NOW()
+);
